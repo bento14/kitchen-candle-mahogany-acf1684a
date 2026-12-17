@@ -1,24 +1,24 @@
-"""Kitchen Candle: inspired-by Mahogany Teakwood recipe (make.fun entry).
+"""Kitchen Candle v2: inspired-by Mahogany Teakwood recipe (make.fun).
 
 Writes one short DIY candle recipe to /output/entry.txt, built only from
 the public notes (rich mahogany, black teakwood, dark oak, frosted
-lavender): 170 g soy wax + 17 g fragrance (10%) split 7/5/3/2 g so the
-woods lead and lavender stays a frosted lift, in a 240 ml jar with a
-CD-12 wick. Amounts sum to a 187 g pour a first-timer can weigh.
+lavender). V2 vs v1: lavender cut to a 1.5 g accent so the 15.5 g of
+woods lead, a first-burn melt-pool step, and heatproof-surface/draft
+safety, in fewer characters. 170 g soy + 17 g fragrance = 187 g pour.
 """
 
 import os
 from pathlib import Path
 
-ENTRY = """KITCHEN CANDLE — inspired-by Mahogany Teakwood: original blend from public notes, not the proprietary formula
-One candle: 240 ml heatproof jar (70 mm mouth), CD-12 cotton wick, 0.1 g scale, thermometer, jug.
-Weigh 170 g Golden 464 soy wax + 17 g fragrance (10% load): rich mahogany oil 7 g, black teakwood oil 5 g, dark oak oil 3 g, frosted lavender oil 2 g. Woods lead, lavender just lifts. Pour: 187 g.
-1) Stick wick dead-centre; warm jar in hot tap water and dry it (fewer wet spots).
-2) Melt wax in jug in simmering water to 82°C/180°F — never direct heat.
-3) Off heat, cool to 71°C/160°F, add all 17 g fragrance, stir slowly 2 minutes. Hotter flashes off the lavender; cooler binds poorly.
-4) At 60°C/140°F pour slowly, wick centred with a peg across the rim; tap jar to free bubbles.
-5) Cool undisturbed 24 hours; cure 7-10 days before lighting, or soy smells thin.
-Safety: trim wick to 5 mm before each burn, never leave unattended or lit over 4 hours, stop at 10 mm wax left."""
+ENTRY = """KITCHEN CANDLE — original Mahogany Teakwood-inspired blend, public notes only
+One 187 g candle: 240 ml jar (70 mm mouth), CD-12 wick, 0.1 g scale, thermometer, jug.
+Weigh 170 g Golden 464 soy wax + 17 g fragrance (10% of wax): rich mahogany 7.5 g, black teakwood 5 g, dark oak 3 g, frosted lavender 1.5 g. Woods (15.5 g) lead; lavender just lifts.
+1) Stick wick dead-centre; warm jar, dry it (fewer wet spots).
+2) Melt wax in jug in simmering water to 82°C/180°F, never direct heat.
+3) Cool to 71°C/160°F, add fragrance, stir gently 2 min — hotter burns off lavender, cooler binds poorly.
+4) Pour at 60°C/140°F, centre wick with a peg, tap out bubbles.
+5) Cool 24 h untouched, cure 7-10 days; first burn 2-3 h so the melt pool reaches the edge, no tunnel.
+Safety: trim wick to 5 mm, burn on a heatproof surface away from drafts, never unattended or over 4 h, stop at 10 mm wax left."""
 
 assert 1 <= len(ENTRY) <= 1000, f"entry must be 1-1000 chars, got {len(ENTRY)}"
 
